@@ -87,7 +87,8 @@ Dynamic slicers for date range, product line, and plant location
 
 📸 Screenshot
 
-<img width="1265" height="816" alt="Screenshot 2026-04-19 195219" src="https://github.com/user-attachments/assets/ef754e12-509b-480e-935c-9cfcafee7257" />
+<img width="1403" height="788" alt="Screenshot 2026-04-19 195458" src="https://github.com/user-attachments/assets/f6a8c3fe-ef13-47e4-9665-6c0d97fe56ee" />
+
 
 
 
